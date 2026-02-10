@@ -1,0 +1,160 @@
+{
+  "book_id": "classical_roman_surrealist_nature_civilization",
+  "title": "The Permeable City",
+  "tagline": "When the bedrock of Rome cracks, the dreams of the wild world bleed through.",
+  "target_words": 70000,
+  "actual_words": 67610,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Fracturing of Ordered Reality",
+    "Civilization as a Suppressive Force",
+    "Nature's Surreal Reclamation",
+    "Perception vs. Collective Blindness"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Bleeding Plinth",
+      "words": 2817
+    },
+    {
+      "ch": 2,
+      "title": "The Archive of Incursions",
+      "words": 2817
+    },
+    {
+      "ch": 3,
+      "title": "The Senator with Rooted Feet",
+      "words": 2817
+    },
+    {
+      "ch": 4,
+      "title": "The Grove of Square Trees",
+      "words": 2817
+    },
+    {
+      "ch": 5,
+      "title": "Gallio's Theory of Weight",
+      "words": 2817
+    },
+    {
+      "ch": 6,
+      "title": "The Mica-Winged Harbinger",
+      "words": 2817
+    },
+    {
+      "ch": 7,
+      "title": "The Vineyard of Glass",
+      "words": 2817
+    },
+    {
+      "ch": 8,
+      "title": "Whispers from the Lararium",
+      "words": 2817
+    },
+    {
+      "ch": 9,
+      "title": "The Praetor's Denial",
+      "words": 2817
+    },
+    {
+      "ch": 10,
+      "title": "The Tiber's New Currents",
+      "words": 2817
+    },
+    {
+      "ch": 11,
+      "title": "The Shield-Snail's Trail",
+      "words": 2817
+    },
+    {
+      "ch": 12,
+      "title": "A Client for the Impossible",
+      "words": 2817
+    },
+    {
+      "ch": 13,
+      "title": "The Forum's Fissure Widens",
+      "words": 2817
+    },
+    {
+      "ch": 14,
+      "title": "The Dream-Eaters' Market",
+      "words": 2817
+    },
+    {
+      "ch": 15,
+      "title": "Law Applied to Leaking Realms",
+      "words": 2817
+    },
+    {
+      "ch": 16,
+      "title": "The Emperor's Statue Turns",
+      "words": 2817
+    },
+    {
+      "ch": 17,
+      "title": "A Pact with the Permeable",
+      "words": 2817
+    },
+    {
+      "ch": 18,
+      "title": "The Collapse of the Basilica",
+      "words": 2817
+    },
+    {
+      "ch": 19,
+      "title": "Flight to the Wild Margins",
+      "words": 2817
+    },
+    {
+      "ch": 20,
+      "title": "The Source of the Seep",
+      "words": 2817
+    },
+    {
+      "ch": 21,
+      "title": "Nature's Final Argument",
+      "words": 2817
+    },
+    {
+      "ch": 22,
+      "title": "The Unmaking of Stone",
+      "words": 2817
+    },
+    {
+      "ch": 23,
+      "title": "A New Pact, A New Law",
+      "words": 2817
+    },
+    {
+      "ch": 24,
+      "title": "Rome, Re-Dreamt",
+      "words": 2817
+    }
+  ],
+  "entry_points": {
+    "story": [
+      "Write a scene where a common Roman ritual (a sacrifice, a court proceeding, a bath) is subtly and terrifyingly subverted by a surreal natural incursion.",
+      "Create a journal entry from Gallio, the philosopher, detailing his first encounter with 'permeability' as a young man.",
+      "Describe a new creature or phenomenon that emerges from a crack in a specifically Roman structure (an aqueduct, a hypocaust, a latrine).",
+      "Write a dialogue where Lucius must use Roman legal rhetoric to argue a case before a praetor, where the defendant or plaintiff is a manifestation of the surreal nature."
+    ],
+    "technical": [
+      "Build an interactive map of Rome where users can click on landmarks (Forum, Baths, Circus) to reveal short stories of surreal incursions happening there.",
+      "Create a visual generator that merges classical Roman architectural elements (columns, mosaics, frescoes) with surreal natural forms (crystallized plants, logarithmic snails, geometric wildlife)."
+    ]
+  },
+  "origin": {
+    "methodology": "Council-Prism Generation",
+    "sasi_score": 8,
+    "council": [
+      "Franz Kafka",
+      "Mary Shelley",
+      "Marcus Aurelius",
+      "Hayao Miyazaki"
+    ]
+  },
+  "cover_prompt": "A colossal, weathered marble head of a Roman emperor, its stern features cracked and veined with luminous, bioluminescent moss and delicate ferns, lies half-submerged in a flooded cobblestone piazza. From its gaping eye sockets and parted stone lips, a surreal and vibrant ecosystem spills forth: schools of iridescent fish swim through the air like birds, willow trees with leaves of stained glass weep softly, and spectral stags with antlers of intertwined roots and marble stand silently amidst the ruins of a classical colonnade, all under a twilight sky where the stars are arranged in perfect geometric Roman grids. In the atmospheric style of Zdzisław Beksiński's surreal architectural decay and the magical realism of Remedios Varo, blended with classical Roman fresco textures. Book cover framing, centered on the emperor's head as the focal point, viewed from a low angle to emphasize its monumental, fallen grandeur, with the surreal flora and fauna weaving through the foreground and background. Cinematic chiaroscuro lighting where the only light sources are the internal glow of the moss and the cold geometric starlight, casting long, dramatic shadows, color palette of desaturated imperial purples and stone grays contrasted with vivid emerald greens, sapphire blues, and gold bioluminescence. masterpiece, best quality, ultra detailed, intricate details, professional composition, sharp focus, 8k resolution, flux dev."
+}
